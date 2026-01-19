@@ -1,0 +1,25 @@
+{
+  "data": {
+    "portafolio": null,
+    "acfGroup": {
+      "name": "NewCamposPortafolio",
+      "fields": [
+        {
+          "name": "videoPortafolio",
+          "type": {
+            "name": "String",
+            "kind": "SCALAR"
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "debug": [
+      {
+        "type": "DEBUG_LOGS_INACTIVE",
+        "message": "GraphQL Debug logging is not active. To see debug logs, GRAPHQL_DEBUG must be enabled."
+      }
+    ]
+  }
+}

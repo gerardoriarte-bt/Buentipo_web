@@ -1,0 +1,164 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #020024;
+  --foreground: #000000;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  background: linear-gradient(81.45deg, #0d0d75 35.94%, #2f77dd 98.84%);
+  /* background: linear-gradient(90deg, #0d0d75 40%, #2f77dd 100%); */
+  /* background: linear-gradient(90deg, #0d0d75 20%, #2f77dd 90%, #2f77dd 100%); */
+
+  /* mix-blend-mode: multiply; */
+  /* background: linear-gradient(45deg, #000035 0%, #3489ff 100%); */
+
+  /* background-size: 300% 300%; */
+
+  /* background: radial-gradient(
+      farthest-corner at top,
+      rgba(2, 0, 36, 1) 0%,
+      rgba(9, 9, 121, 1) 0%,
+      rgba(0, 212, 255, 1) 100%
+    )
+    top right/200% 200%;
+
+    animation: colorChange 10s infinite alternate;
+    */
+
+  /* animation: gradient-alternate 10s infinite ease-out alternate; */
+
+  font-family: Helvetica, sans-serif, Arial;
+}
+
+.font-messina {
+  font-family: var(--font-messina-sans), 'Messina Sans', Helvetica, sans-serif, Arial;
+}
+
+.font-sf-mono {
+  font-family: var(--font-sf-mono), 'SF Mono', monospace, sans-serif, Arial;
+}
+
+.font-ivy-light {
+  font-family: var(--font-ivy-journal-light), 'Ivy Light', Helvetica, sans-serif, Arial;
+}
+
+.font-ivy-light-italic {
+  font-family: var(--font-ivy-journal-light-italic), 'Ivy Light Italic', Helvetica, sans-serif, Arial;
+}
+
+.font-kuunari-black {
+  font-family: var(--font-kuunari-black), 'Kuunari Black', Helvetica, sans-serif, Arial;
+}
+
+.font-denton {
+  font-family: var(--font-denton-condensed), 'Denton Condensed', Helvetica, sans-serif, Arial;
+}
+
+.font-denton-italic {
+  font-family: var(--font-denton-condensed-italic), 'Denton Condensed', Helvetica, sans-serif, Arial;
+}
+
+.animate__delay-1s {
+  animation-delay: 1s !important;
+}
+
+@keyframes gradient-alternate {
+  0% {
+    background-position: 0% 0%;
+  }
+  25% {
+    background-position: 50% 0%;
+  }
+  50% {
+    background-position: 100% 0%;
+  }
+  75% {
+    background-position: 50% 0%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+.loader {
+  --s: 20px;
+
+  --_d: calc(0.353 * var(--s));
+  width: calc(var(--s) + var(--_d));
+  aspect-ratio: 1;
+  display: grid;
+}
+.loader:before,
+.loader:after {
+  content: '';
+  grid-area: 1/1;
+  clip-path: polygon(
+    var(--_d) 0,
+    100% 0,
+    100% calc(100% - var(--_d)),
+    calc(100% - var(--_d)) 100%,
+    0 100%,
+    0 var(--_d)
+  );
+  background: conic-gradient(from -90deg at calc(100% - var(--_d)) var(--_d), #fff 135deg, #aaa 0 270deg, #e9e9e9 0);
+  animation: l6 2s infinite;
+}
+.loader:after {
+  animation-delay: -1s;
+}
+@keyframes l6 {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(30px, 0);
+  }
+  50% {
+    transform: translate(30px, 30px);
+  }
+  75% {
+    transform: translate(0, 30px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.text-shadow {
+  text-shadow: rgba(0, 0, 0, 0.6) 1px 0 15px;
+}
+
+.orange_grad {
+  background: linear-gradient(269.81deg, #ff7800 0.2%, #e63b2c 99.87%);
+  /* background: linear-gradient(90deg, #c63c32 0%, #ff7817 50%, #c63c32 100%); */
+}
+
+.blue_grad {
+  background: linear-gradient(270deg, #0077e1 -4.37%, #0f137b 102.86%);
+  /* background: linear-gradient(90deg, #0d0d75 0%, #2f77dd 50%, #0d0d75 100%); */
+}
+
+.gray_grad {
+  background: linear-gradient(269.91deg, #757e94 -1.84%, #3f4043 99.93%);
+}
+
+/* 3dSlider */
+.anim-slider-item {
+  transform-style: preserve-3d;
+}

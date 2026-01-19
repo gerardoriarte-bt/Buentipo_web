@@ -1,0 +1,10 @@
+export { default as BuenTipoLogo } from './bt_logo.png';
+export { default as ContactBG } from './contact_bg.png';
+export { default as IGLogo } from './ig.png';
+export { default as YTLogo } from './yt.png';
+export { default as Barbudo } from './barbudo.png';
+export { default as LOBT } from './lo_bt.png';
+export { default as WGF } from './wgf.png';
+export { default as BuenTipoLogo2 } from './bt_logo_2.png';
+export { default as Hunger } from './hunger.png';
+export { default as BavariaSample } from './bavaria_sample.png';

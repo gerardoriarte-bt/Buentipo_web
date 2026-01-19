@@ -1,0 +1,41 @@
+.type_loading {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  width: 100%;
+  overflow: hidden;
+  gap: 10px;
+
+  font-size: 12px;
+  font-family: 'Source Code Pro', monospace;
+
+  & > img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+  }
+}
+
+.typewriter {
+  /* width: 100%; */
+  width: fit-content;
+
+  & > p {
+    width: fit-content;
+    text-align: left;
+    font-size: 12px;
+    text-shadow: rgba(0, 0, 0, 0.6) 1px 0 15px;
+  }
+
+  @media screen and (min-width: 768px) {
+    & > p {
+      font-size: 12px;
+    }
+  }
+}
+
+.type_loaded_icon {
+  color: #ee0b75;
+  /* color: white; */
+  font-size: 20px;
+}

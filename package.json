@@ -1,0 +1,43 @@
+{
+  "name": "web-bt",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4024 --turbo",
+    "build": "next build",
+    "start": "next start -p 4024",
+    "server:prod": "yarn install --production && next start -p 4024",
+    "lint": "next lint",
+    "build:image": "yarn build && docker buildx build --platform linux/amd64 -t desarrolloant/web-bt:dev -f ./Dockerfile . --load",
+    "push:image": "docker push desarrolloant/web-bt:dev",
+    "deploy": "yarn build:image && yarn push:image"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.1",
+    "@react-three/drei": "^9.118.0",
+    "@react-three/fiber": "^8.17.10",
+    "animate.css": "^4.1.1",
+    "axios": "^1.7.8",
+    "canvas": "^2.11.2",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "gsap": "^3.12.5",
+    "material-symbols": "^0.27.2",
+    "next": "14.2.15",
+    "openai": "^4.73.1",
+    "react": "19.0.0-rc-66855b96-20241106",
+    "react-dom": "19.0.0-rc-66855b96-20241106",
+    "react-intersection-observer": "^10.0.0",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "15.0.3",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

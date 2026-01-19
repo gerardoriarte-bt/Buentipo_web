@@ -1,0 +1,10 @@
+version: '3.9'
+
+services:
+  app:
+    container_name: web-bt
+    image: desarrolloant/web-bt:dev
+    platform: linux/amd64
+    ports:
+      - 4024:4024
+    restart: "always"
